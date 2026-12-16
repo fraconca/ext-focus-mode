@@ -249,9 +249,13 @@ function getConfigForHost(host) {
 
   if (!config) {
     const parts = host.split('.');
-    if (parts.length > 2) {
-      const rootHost = parts.slice(-2).join('.');
-      config = FOCUS_SITE_CONFIGS[rootHost] || null;
+    while (parts.length > 2) {
+      parts.shift();
+      const candidate = parts.join('.');
+      if (FOCUS_SITE_CONFIGS[candidate]) {
+        config = FOCUS_SITE_CONFIGS[candidate];
+        break;
+      }
     }
   }
 

@@ -187,9 +187,11 @@
     selectionIcon.title = "Destacar texto";
     selectionIcon.innerHTML = `${HIGHLIGHTER_SVG}<span>Destacar</span>`;
     
-    // Posiciona logo abaixo/lado do final da seleção
-    selectionIcon.style.top = `${window.scrollY + lastRect.bottom + 10}px`;
-    selectionIcon.style.left = `${window.scrollX + lastRect.right - 20}px`;
+    // Posiciona dentro dos limites da viewport
+    const top = Math.max(8, window.scrollY + lastRect.bottom + 10);
+    const left = Math.min(Math.max(8, window.scrollX + lastRect.right - 20), window.scrollX + window.innerWidth - 130);
+    selectionIcon.style.top = `${top}px`;
+    selectionIcon.style.left = `${left}px`;
 
     // Evita que o clique no ícone limpe a seleção do texto
     selectionIcon.addEventListener("mousedown", (evt) => {
@@ -224,8 +226,10 @@
     selectionIcon.title = "Desmarcar";
     selectionIcon.innerHTML = `<span aria-hidden="true">✕</span><span>Desmarcar</span>`;
     
-    selectionIcon.style.top = `${window.scrollY + rect.bottom + 5}px`;
-    selectionIcon.style.left = `${window.scrollX + rect.right - 10}px`;
+    const top = Math.max(8, window.scrollY + rect.bottom + 5);
+    const left = Math.min(Math.max(8, window.scrollX + rect.right - 10), window.scrollX + window.innerWidth - 130);
+    selectionIcon.style.top = `${top}px`;
+    selectionIcon.style.left = `${left}px`;
 
     // Evita que o clique limpe qualquer estado
     selectionIcon.addEventListener("mousedown", (evt) => {
@@ -250,31 +254,51 @@
     }
   }
 
-  function applyHighlight(selection) {
-    if (!selection || selection.isCollapsed) return;
-    
-    const range = selection.getRangeAt(0);
+  function createHighlightSpan() {
     const span = document.createElement("span");
     span.className = "focus-mode-highlight";
-    // Usamos !important para garantir que o estilo do site não sobrescreva
     span.style.setProperty("background-color", highlighterColor, "important");
-    span.style.setProperty("color", "black", "important");
+    span.style.setProperty("color", "#0f172a", "important");
     span.style.display = "inline";
-    
+    return span;
+  }
+
+  function applyHighlight(selection) {
+    if (!selection || selection.isCollapsed) return;
+
+    const range = selection.getRangeAt(0);
+
     try {
+      const span = createHighlightSpan();
       range.surroundContents(span);
     } catch (e) {
-      // Fallback para seleções que cruzam limites de nós (ex: parte de um negrito e parte de um texto normal)
-      const mark = document.createElement("mark");
-      mark.className = "focus-mode-highlight";
-      mark.style.setProperty("background-color", highlighterColor, "important");
-      mark.style.setProperty("color", "black", "important");
-      
-      const fragment = range.extractContents();
-      mark.appendChild(fragment);
-      range.insertNode(mark);
+      // Fallback seguro: envolve apenas nós de texto que intersectam a seleção, sem quebrar <p> ou layout
+      const root = range.commonAncestorContainer.nodeType === Node.TEXT_NODE
+        ? range.commonAncestorContainer.parentNode
+        : range.commonAncestorContainer;
+
+      const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null);
+      const textNodes = [];
+      let node;
+      while ((node = walker.nextNode())) {
+        if (node.nodeValue.trim().length > 0 && range.intersectsNode(node)) {
+          textNodes.push(node);
+        }
+      }
+
+      textNodes.forEach((textNode) => {
+        const subRange = document.createRange();
+        const start = textNode === range.startContainer ? range.startOffset : 0;
+        const end = textNode === range.endContainer ? range.endOffset : textNode.length;
+        if (start >= end) return;
+
+        subRange.setStart(textNode, start);
+        subRange.setEnd(textNode, end);
+        const span = createHighlightSpan();
+        subRange.surroundContents(span);
+      });
     }
-    
+
     selection.removeAllRanges();
   }
 
@@ -284,6 +308,7 @@
       parent.insertBefore(el.firstChild, el);
     }
     parent.removeChild(el);
+    parent.normalize();
   }
 
   function toggleDarkMode(on) {

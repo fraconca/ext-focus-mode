@@ -120,40 +120,30 @@ html.focus-mode-active {
   opacity: 1 !important;
 }
 
-/* Dark Mode Implementation - Refined v2.3 */
-html.focus-mode-dark {
+/* Dark Mode Implementation - Direct CSS Colors */
+html.focus-mode-dark,
+html.focus-mode-dark body {
   background-color: #121212 !important;
+  color: #e2e8f0 !important;
   color-scheme: dark !important;
 }
 
-html.focus-mode-dark body {
-  /* Inversão completa para preto e branco, com hue-rotate para preservar tons de pele e cores principais */
-  filter: invert(1) hue-rotate(180deg) !important;
-  background-color: #f5f5f5 !important;
+html.focus-mode-dark :is(main, article, section, div, p, li, span, blockquote, figure, figcaption):not(#focus-mode-floating-toggle):not(#focus-mode-highlighter-icon):not(.focus-mode-highlight):not(.knob):not(.label-text) {
+  background-color: transparent !important;
+  color: inherit !important;
+  border-color: #334155 !important;
 }
 
-/* Re-inversão de mídia e elementos visuais para manter 100% das cores originais */
-html.focus-mode-dark img,
-html.focus-mode-dark video,
-html.focus-mode-dark iframe,
-html.focus-mode-dark canvas,
-html.focus-mode-dark svg,
-html.focus-mode-dark picture,
-html.focus-mode-dark [style*="background-image"],
-html.focus-mode-dark [style*="background: url"],
+html.focus-mode-dark :is(h1, h2, h3, h4, h5, h6) {
+  color: #f8fafc !important;
+}
+
+html.focus-mode-dark a {
+  color: #60a5fa !important;
+}
+
 html.focus-mode-dark .focus-mode-highlight {
-  filter: invert(1) hue-rotate(180deg) !important;
-}
-
-/* Imagens e vídeos ficam levemente mais escuros para melhor conforto visual no modo escuro */
-/* html.focus-mode-dark picture img {
-  filter: invert(1.0) hue-rotate(180deg) brightness(0.9) !important;
-} */
-
-/* Preservação dos componentes da extensão (evita inversão dupla) */
-html.focus-mode-dark #focus-mode-floating-toggle,
-html.focus-mode-dark #focus-mode-highlighter-icon {
-  filter: none !important;
+  color: #0f172a !important;
 }
 
 /* Ajuste específico para o botão no modo escuro */

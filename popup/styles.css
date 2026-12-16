@@ -114,16 +114,15 @@ main.container {
 }
 
 .panel-legend {
-  font-size: 12px;
+  font-size: 11px;
   font-weight: 700;
   text-transform: uppercase;
-  letter-spacing: 0.04em;
+  letter-spacing: 0.05em;
   color: var(--text-muted);
   margin: 0 0 10px 0;
   padding: 0;
-  display: flex;
-  align-items: center;
-  gap: 6px;
+  display: block;
+  width: 100%;
 }
 
 /* Mode Radio Cards */

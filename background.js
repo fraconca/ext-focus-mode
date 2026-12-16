@@ -69,8 +69,10 @@ chrome.runtime.onMessage.addListener((message, sender, sendResponse) => {
             windowId: session.windowId,
             index: session.index
           }, () => {
-            chrome.tabs.update(tabId, { active: true });
-            chrome.windows.update(session.windowId, { focused: true, state: "normal" });
+            if (!chrome.runtime.lastError) {
+              chrome.tabs.update(tabId, { active: true });
+              chrome.windows.update(session.windowId, { focused: true, state: "normal" });
+            }
             chrome.storage.local.remove(sessionKey);
           });
         } else {
@@ -81,4 +83,9 @@ chrome.runtime.onMessage.addListener((message, sender, sendResponse) => {
       });
     }
   }
+});
+
+// Limpa sessões órfãs caso a aba seja fechada diretamente
+chrome.tabs.onRemoved.addListener((tabId) => {
+  chrome.storage.local.remove(`session_${tabId}`);
 });
