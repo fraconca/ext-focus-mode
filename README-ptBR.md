@@ -18,7 +18,7 @@ Transforme portais de notícias poluídos em um ambiente de leitura limpo, silen
 
 Projetado especialmente para ajudar pessoas com **TDAH, neurodivergência, deficiências ocultas ou dificuldade de concentração**, reduzindo a sobrecarga visual para uma leitura mais acessível e confortável.
 
-## ✨ Por que usar o Focus Mode for News?
+## Por que usar o Focus Mode for News?
 
 - **Leitura Sem Distrações**: Oculta menus, rodapés, barras laterais, recomendações, comentários, players de vídeo e banners que disputam sua atenção.
 - **Modo Janela Isolada**: Opcionalmente, move a matéria para uma janela limpa e focada, sem abas ou barra de endereços, e restaura tudo ao desativar.
@@ -30,7 +30,7 @@ Projetado especialmente para ajudar pessoas com **TDAH, neurodivergência, defic
 > **Esta extensão NÃO é um Adblocker.**
 > O Focus Mode for News não bloqueia requisições de rede nem impede o carregamento de scripts. Ele atua apenas na **camada visual (CSS)**, ocultando elementos da interface para melhorar o foco na leitura. Por isso, alguns portais com detecção de bloqueadores podem exibir avisos ao identificar que containers de anúncio foram ocultados.
 
-## 🌐 Portais Suportados
+## Portais Suportados
 
 Regras otimizadas para os principais portais de notícias:
 
@@ -42,14 +42,14 @@ Regras otimizadas para os principais portais de notícias:
 - BBC
 - R7, Poder360, Correio Braziliense, CartaCapital, InfoMoney e Revista Oeste
 
-## 🛠️ Instalação (Modo Desenvolvedor)
+## Instalação (Modo Desenvolvedor)
 
 1. Clone ou baixe este repositório.
 2. Abra o Chrome (ou Brave/Edge) e acesse `chrome://extensions/`.
 3. Ative o **Modo do desenvolvedor** no canto superior direito.
 4. Clique em **Carregar sem compactação** e selecione a pasta raiz do projeto.
 
-## 📖 Como Usar
+## Como Usar
 
 1. Acesse qualquer matéria em um dos portais suportados.
 2. Clique no ícone da extensão na barra do navegador (ou use o botão flutuante **ON/OFF** na lateral da página).
@@ -58,7 +58,7 @@ Regras otimizadas para os principais portais de notícias:
 ---
 Desenvolvido para melhorar sua produtividade e foco na leitura.
 
-## 📬 Contato
+## Contato
 
 [![X](https://img.shields.io/badge/X-@FraConca-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/FraConca)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Flavio%20Conca-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/flavio-conca/)

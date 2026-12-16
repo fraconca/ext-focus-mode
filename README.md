@@ -18,7 +18,7 @@ Turn cluttered news websites into a clean, quiet, distraction-free reading envir
 
 Designed especially to help people with **ADHD, neurodivergence, hidden disabilities, or difficulty concentrating**, reducing visual overload for a more accessible and comfortable reading experience.
 
-## ✨ Why use Focus Mode for News?
+## Why use Focus Mode for News?
 
 - **Distraction-Free Reading**: Hides menus, footers, sidebars, recommendations, comments, video players, and banners competing for your attention.
 - **Isolated Window Mode**: Optionally moves the article to a clean, focused window without tabs or an address bar, and restores everything when turned off.
@@ -30,7 +30,7 @@ Designed especially to help people with **ADHD, neurodivergence, hidden disabili
 > **This extension is NOT an adblocker.**
 > Focus Mode for News does not block network requests or prevent scripts from loading. It operates strictly on the **visual layer (CSS)**, hiding interface elements to improve reading focus. Because of this, some websites with adblock detection may display notices when they detect that ad containers have been hidden.
 
-## 🌐 Supported Portals
+## Supported Portals
 
 Optimized rules for major news portals:
 
@@ -42,14 +42,14 @@ Optimized rules for major news portals:
 - BBC
 - R7, Poder360, Correio Braziliense, CartaCapital, InfoMoney, and Revista Oeste
 
-## 🛠️ Installation (Developer Mode)
+## Installation (Developer Mode)
 
 1. Clone or download this repository.
 2. Open Chrome (or Brave/Edge) and go to `chrome://extensions/`.
 3. Enable **Developer mode** in the top-right corner.
 4. Click **Load unpacked** and select the root folder of this project.
 
-## 📖 How to Use
+## How to Use
 
 1. Open any article on one of the supported portals.
 2. Click the extension icon in the browser toolbar (or use the floating **ON/OFF** toggle on the side of the page).
@@ -58,7 +58,7 @@ Optimized rules for major news portals:
 ---
 Built to improve your productivity and reading focus.
 
-## 📬 Contact
+## Contact
 
 [![X](https://img.shields.io/badge/X-@FraConca-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/FraConca)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Flavio%20Conca-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/flavio-conca/)

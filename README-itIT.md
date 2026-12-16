@@ -18,7 +18,7 @@ Trasforma i portali di notizie affollati in un ambiente di lettura pulito, silen
 
 Progettato appositamente per aiutare le persone con **ADHD, neurodivergenza, disabilità invisibili o difficoltà di concentrazione**, riducendo il sovraccarico visivo per una lettura più accessibile e confortevole.
 
-## ✨ Perché usare Focus Mode for News?
+## Perché usare Focus Mode for News?
 
 - **Lettura senza distrazioni**: Nasconde menu, piè di pagina, barre laterali, consigli, commenti, lettori video e banner che competono per la tua attenzione.
 - **Modalità finestra isolata**: Sposta l'articolo in una finestra pulita senza schede né barra degli indirizzi, ripristinando tutto alla disattivazione.
@@ -30,7 +30,7 @@ Progettato appositamente per aiutare le persone con **ADHD, neurodivergenza, dis
 > **Questa estensione NON è un Adblocker.**
 > Focus Mode for News non blocca le richieste di rete né impedisce il caricamento degli script. Agisce esclusivamente sul **livello visivo (CSS)**, nascondendo gli elementi dell'interfaccia per migliorare la concentrazione.
 
-## 🌐 Portali supportati
+## Portali supportati
 
 Regole ottimizzate per i principali portali di notizie:
 
@@ -42,14 +42,14 @@ Regole ottimizzate per i principali portali di notizie:
 - BBC
 - R7, Poder360, Correio Braziliense, CartaCapital, InfoMoney e Revista Oeste
 
-## 🛠️ Installazione (Modalità sviluppatore)
+## Installazione (Modalità sviluppatore)
 
 1. Clona o scarica questo repository.
 2. Apri Chrome (o Brave/Edge) e vai su `chrome://extensions/`.
 3. Attiva la **Modalità sviluppatore** in alto a destra.
 4. Clicca su **Carica estensione non pacchettizzata** e seleziona la cartella principale del progetto.
 
-## 📖 Come usare
+## Come usare
 
 1. Apri un articolo su uno dei portali supportati.
 2. Clicca sull'icona dell'estensione nella barra degli strumenti (o usa il pulsante flottante **ON/OFF** a lato della pagina).
@@ -58,7 +58,7 @@ Regole ottimizzate per i principali portali di notizie:
 ---
 Sviluppato per migliorare la produttività e la concentrazione durante la lettura.
 
-## 📬 Contatti
+## Contatti
 
 [![X](https://img.shields.io/badge/X-@FraConca-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/FraConca)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Flavio%20Conca-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/flavio-conca/)

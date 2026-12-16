@@ -18,7 +18,7 @@ Transformez les portails d'actualités encombrés en un espace de lecture propre
 
 Conçu spécialement pour aider les personnes atteintes de **TDAH, de neurodivergence, de handicaps invisibles ou ayant des difficultés de concentration**, en réduisant la surcharge visuelle pour une lecture plus accessible et confortable.
 
-## ✨ Pourquoi utiliser Focus Mode for News ?
+## Pourquoi utiliser Focus Mode for News ?
 
 - **Lecture sans distractions** : Masque les menus, pieds de page, barres latérales, recommandations, commentaires, lecteurs vidéo et bannières qui détournent votre attention.
 - **Mode fenêtre isolée** : Déplace l'article dans une fenêtre épurée sans onglets ni barre d'adresse, et restaure tout lors de la désactivation.
@@ -30,7 +30,7 @@ Conçu spécialement pour aider les personnes atteintes de **TDAH, de neurodiver
 > **Cette extension n'est PAS un bloqueur de publicités (Adblocker).**
 > Focus Mode for News ne bloque pas les requêtes réseau et n'empêche pas le chargement des scripts. Elle agit uniquement sur la **couche visuelle (CSS)** en masquant certains éléments d'interface pour améliorer la concentration.
 
-## 🌐 Portails pris en charge
+## Portails pris en charge
 
 Règles optimisées pour les principaux portails d'actualités :
 
@@ -42,14 +42,14 @@ Règles optimisées pour les principaux portails d'actualités :
 - BBC
 - R7, Poder360, Correio Braziliense, CartaCapital, InfoMoney et Revista Oeste
 
-## 🛠️ Installation (Mode développeur)
+## Installation (Mode développeur)
 
 1. Clonez ou téléchargez ce dépôt.
 2. Ouvrez Chrome (ou Brave/Edge) et accédez à `chrome://extensions/`.
 3. Activez le **Mode développeur** en haut à droite.
 4. Cliquez sur **Charger l'extension non empaquetée** et sélectionnez le dossier racine du projet.
 
-## 📖 Utilisation
+## Utilisation
 
 1. Ouvrez un article sur l'un des portails pris en charge.
 2. Cliquez sur l'icône de l'extension dans la barre d'outils (ou utilisez le bouton flottant **ON/OFF** sur le côté de la page).
@@ -58,7 +58,7 @@ Règles optimisées pour les principaux portails d'actualités :
 ---
 Conçu pour améliorer votre productivité et votre concentration lors de la lecture.
 
-## 📬 Contact
+## Contact
 
 [![X](https://img.shields.io/badge/X-@FraConca-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/FraConca)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Flavio%20Conca-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/flavio-conca/)

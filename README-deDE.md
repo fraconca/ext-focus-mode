@@ -18,7 +18,7 @@ Verwandeln Sie überladene Nachrichtenportale mit nur einem Klick in eine ruhige
 
 Speziell entwickelt für Menschen mit **ADHS, Neurodivergenz, unsichtbaren Behinderungen oder Konzentrationsschwierigkeiten**, um visuelle Reizüberflutung zu reduzieren und ein angenehmeres Lesen zu ermöglichen.
 
-## ✨ Warum Focus Mode for News?
+## Warum Focus Mode for News?
 
 - **Ablenkungsfreies Lesen**: Blendet Menüs, Fußzeilen, Seitenleisten, Empfehlungen, Kommentare, Videoplayer und Banner aus.
 - **Isolierter Fenstermodus**: Verschiebt den Artikel optional in ein sauberes Fenster ohne Tabs oder Adressleiste und stellt beim Deaktivieren alles wieder her.
@@ -30,7 +30,7 @@ Speziell entwickelt für Menschen mit **ADHS, Neurodivergenz, unsichtbaren Behin
 > **Diese Erweiterung ist KEIN Adblocker.**
 > Focus Mode for News blockiert keine Netzwerkanfragen und verhindert nicht das Laden von Skripten. Sie arbeitet ausschließlich auf der **visuellen Ebene (CSS)**, um ablenkende Oberflächenelemente auszublenden.
 
-## 🌐 Unterstützte Portale
+## Unterstützte Portale
 
 Optimierte Regeln für führende Nachrichtenportale:
 
@@ -42,14 +42,14 @@ Optimierte Regeln für führende Nachrichtenportale:
 - BBC
 - R7, Poder360, Correio Braziliense, CartaCapital, InfoMoney und Revista Oeste
 
-## 🛠️ Installation (Entwicklermodus)
+## Installation (Entwicklermodus)
 
 1. Klonen oder laden Sie dieses Repository herunter.
 2. Öffnen Sie Chrome (oder Brave/Edge) und navigieren Sie zu `chrome://extensions/`.
 3. Aktivieren Sie oben rechts den **Entwicklermodus**.
 4. Klicken Sie auf **Entpackte Erweiterung laden** und wählen Sie den Stammordner dieses Projekts.
 
-## 📖 Verwendung
+## Verwendung
 
 1. Öffnen Sie einen Artikel auf einem der unterstützten Portale.
 2. Klicken Sie auf das Erweiterungssymbol in der Symbolleiste (oder nutzen Sie den schwebenden **ON/OFF**-Schalter am Seitenrand).
@@ -58,7 +58,7 @@ Optimierte Regeln für führende Nachrichtenportale:
 ---
 Entwickelt, um Ihre Produktivität und Lesekonzentration zu verbessern.
 
-## 📬 Kontakt
+## Kontakt
 
 [![X](https://img.shields.io/badge/X-@FraConca-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/FraConca)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Flavio%20Conca-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/flavio-conca/)
