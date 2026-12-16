@@ -59,30 +59,38 @@ html.focus-mode-active {
 #focus-mode-highlighter-icon {
   position: absolute;
   z-index: 1000000;
-  background: white;
-  border: 1px solid #111;
-  border-radius: 50%;
-  width: 32px;
+  background: #ffffff;
+  border: 1.5px solid #0f172a;
+  border-radius: 999px;
   height: 32px;
-  display: flex;
+  padding: 0 12px;
+  display: inline-flex;
   align-items: center;
   justify-content: center;
+  gap: 6px;
   cursor: pointer;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
-  transition: transform 0.2s ease;
-  color: #111;
-  font-size: 18px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  transition: transform 0.15s ease, background-color 0.15s ease;
+  color: #0f172a;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
 }
 
 #focus-mode-highlighter-icon:hover {
-  transform: scale(1.1);
-  background: #f8f8f8;
+  transform: translateY(-1px);
+  background: #f1f5f9;
 }
 
 #focus-mode-highlighter-icon.remove-mode {
-  border-color: #ff00a7;
-  color: #ff00a7;
-  background: #fff0f9;
+  border-color: #be123c;
+  color: #be123c;
+  background: #fff1f2;
+}
+
+#focus-mode-highlighter-icon.remove-mode:hover {
+  background: #ffe4e6;
 }
 
 .focus-mode-highlight {

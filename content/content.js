@@ -169,8 +169,10 @@
 
     selectionIcon = document.createElement("div");
     selectionIcon.id = "focus-mode-highlighter-icon";
-    selectionIcon.title = "Highlight Text";
-    selectionIcon.innerHTML = HIGHLIGHTER_SVG;
+    selectionIcon.setAttribute("role", "button");
+    selectionIcon.setAttribute("aria-label", "Destacar texto selecionado");
+    selectionIcon.title = "Destacar texto";
+    selectionIcon.innerHTML = `${HIGHLIGHTER_SVG}<span>Destacar</span>`;
     
     // Posiciona logo abaixo/lado do final da seleção
     selectionIcon.style.top = `${window.scrollY + lastRect.bottom + 10}px`;
@@ -204,7 +206,10 @@
     selectionIcon = document.createElement("div");
     selectionIcon.id = "focus-mode-highlighter-icon";
     selectionIcon.classList.add("remove-mode");
-    selectionIcon.innerHTML = HIGHLIGHTER_SVG;
+    selectionIcon.setAttribute("role", "button");
+    selectionIcon.setAttribute("aria-label", "Desmarcar texto destacado");
+    selectionIcon.title = "Desmarcar";
+    selectionIcon.innerHTML = `<span aria-hidden="true">✕</span><span>Desmarcar</span>`;
     
     selectionIcon.style.top = `${window.scrollY + rect.bottom + 5}px`;
     selectionIcon.style.left = `${window.scrollX + rect.right - 10}px`;
