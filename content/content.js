@@ -27,8 +27,8 @@
     if (config.selectorsToHide && config.selectorsToHide.length > 0) {
       css += `${config.selectorsToHide.join(", ")} { display: none !important; }\n`;
     }
-    // Ocultar divs que contenham vídeo (sem ocultar containers de artigo com <p>/<article>/<main>) ou banners
-    css += `div:has(> video), div:has(video):not(:has(p, article, main)), div[class*="banner" i], div[id*="banner" i], div:has(> [class*="banner" i]), div:has(> [id*="banner" i]) { display: none !important; }\n`;
+    // Ocultar divs que contenham vídeo ou sejam banners (sem ocultar containers que contenham <p> ou <main>)
+    css += `div:has(video):not(:has(p, main)), div[class*="banner" i]:not(:has(p, article, main)), div[id*="banner" i]:not(:has(p, article, main)) { display: none !important; }\n`;
     if (config.customCSS) {
       css += config.customCSS;
     }

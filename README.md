@@ -21,7 +21,6 @@ Uma extensão do Chrome projetada para remover distrações e proporcionar uma e
 
 A extensão possui regras otimizadas para:
 
-- New York Times
 - G1 (Globo)
 - UOL / Folha
 - Terra

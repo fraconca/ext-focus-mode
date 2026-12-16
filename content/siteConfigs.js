@@ -19,7 +19,7 @@ var FOCUS_SITE_CONFIGS = {
       "ul.content-unordered-list", ".player-container",
       ".block-podcast", ".mc-column.entities",
       ".content-ads.content-ads--reveal", ".mc-side-item.mc-side-item--right.content-ads.content-ads--side-ad",
-      ".preferred-source", ".preferred-source--card"
+      ".preferred-source", ".preferred-source--card", ".cxm-block-video"
     ],
     customCSS: `
       a { color: black !important; }
