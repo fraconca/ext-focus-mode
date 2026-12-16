@@ -4,6 +4,8 @@ Todos os marcos importantes e alterações neste projeto serão documentados aqu
 
 O formato é baseado em [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), e este projeto adere a [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
 ## [2.3.2] - 2026-05-11
 ### Fixed
 - Corrigido o "efeito markdown" (marcador de texto) no Dark Mode. Agora as cores do highlight são preservadas e não invertidas, mantendo a visibilidade e as cores originais escolhidas pelo usuário.
@@ -91,7 +93,7 @@ O formato é baseado em [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [2.0.0] - 2026-05-10
 
-### Adicionado
+### Added
 - Versão inicial estável da extensão Focus Mode.
 - Suporte para Manifest V3.
 - Injeção de scripts e estilos dinâmicos para portais de notícias brasileiros e internacionais.
@@ -99,20 +101,20 @@ O formato é baseado em [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 - Inicialização do repositório Git.
 - Documentação inicial (`README.md` e `CHANGELOG.md`).
 
-### Alterado
+### Changed
 - Agora a extensão oculta a barra de navegação e abas ao entrar no modo Focus (usando o modo Fullscreen do navegador).
 - Adicionado `background.js` para gerenciar o estado da janela.
 - Atualizado `manifest.json` para incluir permissões de `tabs` e o service worker.
 - O botão flutuante agora sincroniza o estado de tela cheia automaticamente.
 
-### Alterado
+### Changed
 - Refatoração completa da lógica de foco para ser **aditiva** (Checkbox).
 - **Hide Tabs / Address Bar**: Agora utiliza a técnica de mover a aba para uma janela tipo `popup`. Isso oculta todas as outras abas do campo de visão e remove a barra de URL/Favoritos sem fechar nenhuma aba.
 - **Restauração Inteligente**: Ao desativar o modo foco, a aba retorna automaticamente para sua janela e posição original, restaurando a visualização de todas as outras abas.
 - **Sessão Persistente**: Utiliza `chrome.storage.local` para garantir que a aba saiba para onde voltar mesmo se o Service Worker for reiniciado.
 - **PopUp UI**: Atualizado para usar Checkboxes e refletir o estado real das configurações.
 
-### Corrigido
+### Fixed
 - Problema onde a aba ativa parecia "fechar" ao ativar o modo foco (melhorada a robustez da criação da janela e movimentação da aba).
 - Adicionada permissão `windows` para garantir o controle total das janelas no Mac e Windows.
 - Corrigido problema onde a barra de endereços (URL) continuava visível em alguns casos (agora utiliza a criação direta com `tabId` no modo `popup`).
