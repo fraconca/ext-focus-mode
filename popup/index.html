@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Focus Mode</title>
+
+    <!-- PicoCSS local -->
+    <link rel="stylesheet" href="pico.min.css" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" type="text/css" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/style.css" />
+
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+  </head>
+  <body>
+    <main class="container">
+      <div id="root"></div>
+    </main>
+
+    <!-- React local (obrigatório ser local em MV3) -->
+    <script src="react.development.js"></script>
+    <script src="react-dom.development.js"></script>
+
+    <!-- Nosso código, SEM JSX -->
+    <script src="../content/siteConfigs.js"></script>
+    <script src="main.js"></script>
+  </body>
+</html>

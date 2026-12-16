@@ -1,0 +1,32 @@
+{
+  "extName": {
+    "message": "Focus Mode for News"
+  },
+  "extDescription": {
+    "message": "Hide distractions and read news with focus."
+  },
+  "focusTitle": {
+    "message": "Focus Mode"
+  },
+  "focusSubtitle": {
+    "message": "A clean reading mode for news websites."
+  },
+  "focusButtonOff": {
+    "message": "Activate Focus Mode"
+  },
+  "focusButtonOn": {
+    "message": "Disable Focus Mode"
+  },
+  "toggleLabelOff": {
+    "message": "OFF"
+  },
+  "toggleLabelOn": {
+    "message": "ON"
+  },
+  "supportedSitesTitle": {
+    "message": "Supported sites"
+  },
+  "loremText": {
+    "message": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis dolor quam, eleifend quis varius at, malesuada id nisi."
+  }
+}

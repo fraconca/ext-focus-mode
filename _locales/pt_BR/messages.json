@@ -1,0 +1,32 @@
+{
+  "extName": {
+    "message": "Leitor Modo Foco de Notícias"
+  },
+  "extDescription": {
+    "message": "Oculte distrações e leia notícias com foco."
+  },
+  "focusTitle": {
+    "message": "Focus Mode"
+  },
+  "focusSubtitle": {
+    "message": "Um modo de leitura limpa para sites de notícias."
+  },
+  "focusButtonOff": {
+    "message": "Ativar Modo Foco"
+  },
+  "focusButtonOn": {
+    "message": "Desativar Modo Foco"
+  },
+  "toggleLabelOff": {
+    "message": "OFF"
+  },
+  "toggleLabelOn": {
+    "message": "ON"
+  },
+  "supportedSitesTitle": {
+    "message": "Sites compatíveis"
+  },
+  "loremText": {
+    "message": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis dolor quam, eleifend quis varius at, malesuada id nisi."
+  }
+}

@@ -1,0 +1,32 @@
+{
+    "extName": {
+        "message": "Mode Focus pour les actualités"
+    },
+    "extDescription": {
+        "message": "Masquez les distractions et lisez les actualités avec concentration."
+    },
+    "focusTitle": {
+        "message": "Focus Mode"
+    },
+    "focusSubtitle": {
+        "message": "Un mode de lecture épuré pour les sites d’actualités."
+    },
+    "focusButtonOff": {
+        "message": "Activer le mode focus"
+    },
+    "focusButtonOn": {
+        "message": "Désactiver le mode focus"
+    },
+    "toggleLabelOff": {
+        "message": "OFF"
+    },
+    "toggleLabelOn": {
+        "message": "ON"
+    },
+    "supportedSitesTitle": {
+        "message": "Sites pris en charge"
+    },
+    "loremText": {
+        "message": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis dolor quam, eleifend quis varius at, malesuada id nisi."
+    }
+}
