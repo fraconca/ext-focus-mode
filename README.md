@@ -8,14 +8,14 @@
 
 Uma extensão do Chrome projetada para remover distrações e proporcionar uma experiência de leitura limpa nos principais sites de notícias.
 
-## 🚀 Funcionalidades
+## Funcionalidades
 
 - **Modo Foco Instantâneo**: Ative uma interface minimalista com um único clique.
 - **Remoção de Distrações**: Esconde banners, anúncios, menus laterais e outros elementos que atrapalham a leitura.
 - **Suporte Multi-site**: Configurações específicas para os maiores portais de notícias.
 - **Interface Intuitiva**: Popup simples e direto para controle total da extensão.
 
-## 🌐 Sites Suportados
+## Sites Suportados
 
 A extensão possui regras otimizadas para:
 
@@ -28,7 +28,7 @@ A extensão possui regras otimizadas para:
 - BBC
 - E muitos outros...
 
-## 🛠️ Instalação (Modo Desenvolvedor)
+## Instalação (Modo Desenvolvedor)
 
 1. Clone ou baixe este repositório.
 2. Abra o Chrome e vá para `chrome://extensions/`.
@@ -36,7 +36,7 @@ A extensão possui regras otimizadas para:
 4. Clique em **Carregar sem compactação**.
 5. Selecione a pasta raiz deste projeto.
 
-## 📖 Como Usar
+## Como Usar
 
 1. Navegue até um dos sites de notícias suportados.
 2. Clique no ícone da extensão na barra de ferramentas do Chrome.
@@ -46,7 +46,7 @@ A extensão possui regras otimizadas para:
 ---
 Desenvolvido para melhorar sua produtividade e foco na leitura.
 
-## 📬 Contato
+## Contato
 
 [![X](https://img.shields.io/badge/X-@FraConca-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/FraConca)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Flavio%20Conca-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/flavio-conca/)
