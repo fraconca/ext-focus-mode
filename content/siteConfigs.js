@@ -19,7 +19,8 @@ var FOCUS_SITE_CONFIGS = {
       "ul.content-unordered-list", ".player-container",
       ".block-podcast", ".mc-column.entities",
       ".content-ads.content-ads--reveal", ".mc-side-item.mc-side-item--right.content-ads.content-ads--side-ad",
-      ".preferred-source", ".preferred-source--card", ".cxm-block-video"
+      ".preferred-source", ".preferred-source--card", ".cxm-block-video",
+      ".fc-dialog-overlay", ".fc-ab-dialog"
     ],
     customCSS: `
       a { color: black !important; }
@@ -109,7 +110,7 @@ var FOCUS_SITE_CONFIGS = {
     `
   },
   "www1.folha.uol.com.br": {
-    displayName: "Folha de S.Paulo (PAYWALL)",
+    displayName: "Folha de S.Paulo",
     selectorsToHide: [
       "footer", ".banner", ".paywall", "aside", ".l-header__wrapper", ".c-ad", "div#barrauol", ".js-uol-theme",
       ".c-tools-share.c-tools-share--margin-bottom.c-tools-share--bordered-md.toolbar.rs_skip",
