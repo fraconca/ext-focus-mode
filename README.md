@@ -1,5 +1,7 @@
 # Focus Mode for News
 
+![Focus Mode for News](assets/cover.jpg)
+
 ![Version](https://img.shields.io/badge/Version-2.3.2-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)
 ![Manifest V3](https://img.shields.io/badge/Manifest-V3-0F9D58?style=for-the-badge&logo=googlechrome&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-Vanilla-323330?style=for-the-badge&logo=javascript&logoColor=white)
