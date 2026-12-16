@@ -30,7 +30,18 @@
   "content_scripts": [
     {
       "matches": [
-        "<all_urls>"
+        "*://*.globo.com/*",
+        "*://*.uol.com.br/*",
+        "*://*.terra.com.br/*",
+        "*://*.metropoles.com/*",
+        "*://*.revistaoeste.com/*",
+        "*://*.correiobraziliense.com.br/*",
+        "*://*.cartacapital.com.br/*",
+        "*://*.bbc.com/*",
+        "*://*.r7.com/*",
+        "*://*.infomoney.com.br/*",
+        "*://*.poder360.com.br/*",
+        "*://*.cnnbrasil.com.br/*"
       ],
       "js": [
         "content/siteConfigs.js",

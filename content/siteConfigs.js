@@ -1,3 +1,12 @@
+// Seletores comuns ocultados em todos os sites suportados
+var COMMON_SELECTORS_TO_HIDE = [
+  "header",
+  "aside",
+  "footer",
+  ".sidebar",
+  "[class*=\"newsletter\" i]"
+];
+
 // Configuração por site
 var FOCUS_SITE_CONFIGS = {
   "g1.globo.com": {
@@ -9,7 +18,8 @@ var FOCUS_SITE_CONFIGS = {
       ".mc-bottom", ".row.shopping", ".glb-share-bar.content__share-bar", ".mc-summary.mc-column",
       "ul.content-unordered-list", ".player-container",
       ".block-podcast", ".mc-column.entities",
-      ".content-ads.content-ads--reveal", ".mc-side-item.mc-side-item--right.content-ads.content-ads--side-ad"
+      ".content-ads.content-ads--reveal", ".mc-side-item.mc-side-item--right.content-ads.content-ads--side-ad",
+      ".preferred-source", ".preferred-source--card"
     ],
     customCSS: `
       a { color: black !important; }
@@ -234,14 +244,22 @@ var FOCUS_SITE_CONFIGS = {
 };
 
 function getConfigForHost(host) {
-  // Tenta match exato ou domínio pai
-  if (FOCUS_SITE_CONFIGS[host]) return FOCUS_SITE_CONFIGS[host];
+  let config = FOCUS_SITE_CONFIGS[host] || null;
 
-  const parts = host.split('.');
-  if (parts.length > 2) {
-    const rootHost = parts.slice(-2).join('.');
-    if (FOCUS_SITE_CONFIGS[rootHost]) return FOCUS_SITE_CONFIGS[rootHost];
+  if (!config) {
+    const parts = host.split('.');
+    if (parts.length > 2) {
+      const rootHost = parts.slice(-2).join('.');
+      config = FOCUS_SITE_CONFIGS[rootHost] || null;
+    }
   }
 
-  return null;
+  if (!config) return null;
+
+  return {
+    ...config,
+    selectorsToHide: Array.from(
+      new Set([...COMMON_SELECTORS_TO_HIDE, ...(config.selectorsToHide || [])])
+    )
+  };
 }
