@@ -6,30 +6,43 @@ html.focus-mode-active {
 /* Botão flutuante na página */
 #focus-mode-floating-toggle {
   position: fixed;
-  top: 50%;
-  left: 16px;
-  transform: translateY(-50%);
+  bottom: 20px;
+  left: 20px;
   z-index: 999999;
   background: #ffffff;
-  color: #111;
+  color: #0f172a;
   border-radius: 999px;
-  border: 2px solid #111;
+  border: 2px solid #0f172a;
   padding: 6px 14px;
   font-size: 12px;
+  font-weight: 600;
   font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
     sans-serif;
-  display: flex;
+  display: inline-flex;
   align-items: center;
-  gap: 6px;
+  gap: 8px;
   cursor: pointer;
+  opacity: 0.85;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+  transition: opacity 0.15s ease, background-color 0.2s ease, border-color 0.2s ease;
+}
+
+#focus-mode-floating-toggle:hover,
+#focus-mode-floating-toggle:focus-visible {
+  opacity: 1;
+}
+
+#focus-mode-floating-toggle:focus-visible {
+  outline: 2px solid #2563eb;
+  outline-offset: 2px;
 }
 
 /* Estado ON */
 #focus-mode-floating-toggle.focus-on {
   background: #00e6a8;
   border-color: #00e6a8;
-  color: #ffffff;
+  color: #0f172a;
+  opacity: 1;
 }
 
 /* Knob dentro do botão flutuante */
@@ -38,6 +51,11 @@ html.focus-mode-active {
   height: 14px;
   border-radius: 999px;
   background: currentColor;
+  transition: transform 0.2s ease;
+}
+
+#focus-mode-floating-toggle.focus-on .knob {
+  order: 2;
 }
 
 /* Dark mode da página (só do botão) */

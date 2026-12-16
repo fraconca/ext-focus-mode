@@ -44,12 +44,13 @@
     if (!floatingBtn) return;
     const label = floatingBtn.querySelector(".label-text");
 
+    floatingBtn.setAttribute("aria-checked", isEnabled ? "true" : "false");
     if (isEnabled) {
       floatingBtn.classList.add("focus-on");
-      if (label) label.textContent = "ON";
+      if (label) label.textContent = "Focus ON";
     } else {
       floatingBtn.classList.remove("focus-on");
-      if (label) label.textContent = "OFF";
+      if (label) label.textContent = "Focus OFF";
     }
   }
 
@@ -58,15 +59,27 @@
 
     const btn = document.createElement("div");
     btn.id = "focus-mode-floating-toggle";
+    btn.setAttribute("role", "switch");
+    btn.setAttribute("tabindex", "0");
+    btn.setAttribute("aria-checked", isEnabled ? "true" : "false");
+    btn.setAttribute("aria-label", "Alternar Focus Mode");
+    btn.title = "Alternar Focus Mode";
     // Estado inicial baseado no carregamento do storage
     btn.className = isEnabled ? "focus-on" : "";
     btn.innerHTML = `
       <div class="knob"></div>
-      <span class="label-text">${isEnabled ? "ON" : "OFF"}</span>
+      <span class="label-text">${isEnabled ? "Focus ON" : "Focus OFF"}</span>
     `;
 
     btn.addEventListener("click", () => {
       toggleFocus(!isEnabled, true);
+    });
+
+    btn.addEventListener("keydown", (e) => {
+      if (e.key === "Enter" || e.key === " ") {
+        e.preventDefault();
+        toggleFocus(!isEnabled, true);
+      }
     });
 
     floatingBtn = btn;
