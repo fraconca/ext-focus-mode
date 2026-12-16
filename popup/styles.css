@@ -1,107 +1,266 @@
+:root {
+  --bg: #ffffff;
+  --surface: #f8fafc;
+  --surface-hover: #f1f5f9;
+  --border: #e2e8f0;
+  --text: #0f172a;
+  --text-muted: #475569;
+  --accent: #2563eb;
+  --accent-soft: #eff6ff;
+  --success: #059669;
+  --success-soft: #ecfdf5;
+  --focus-ring: #2563eb;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0f172a;
+    --surface: #1e293b;
+    --surface-hover: #334155;
+    --border: #334155;
+    --text: #f8fafc;
+    --text-muted: #94a3b8;
+    --accent: #60a5fa;
+    --accent-soft: #1e3a8a;
+    --success: #34d399;
+    --success-soft: #064e3b;
+    --focus-ring: #60a5fa;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
 html,
 body {
-  width: 320px;
-  min-height: 420px;
+  width: 340px;
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 14px;
+  line-height: 1.45;
 }
 
-body {
-  padding: 1.5rem 1rem;
+main.container {
+  padding: 16px;
 }
 
-/* Layout principal */
-.focus-card {
-  text-align: center;
-  margin-top: 1rem;
+/* Focus visible for keyboard navigation */
+:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
 }
 
-/* Ícone de “alvo” */
-.focus-icon {
-  width: 80px;
-  height: 80px;
-  border-radius: 24px;
-  margin: 0 auto 1rem auto;
+.popup-shell {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+/* Header */
+.popup-header {
   display: flex;
   align-items: center;
-  justify-content: center;
-  font-size: 40px;
-  background-color: #f2f2f2;
+  justify-content: space-between;
+  gap: 8px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--border);
 }
 
-/* Toggle estilo pill como no layout */
-.toggle-wrapper {
-  margin-top: 2rem;
+.popup-title-group {
   display: flex;
-  justify-content: center;
+  align-items: center;
+  gap: 8px;
 }
 
-.toggle {
-  position: relative;
-  width: 110px;
-  height: 40px;
+.popup-title {
+  font-size: 16px;
+  font-weight: 700;
+  margin: 0;
+  color: var(--text);
+}
+
+.status-pill {
+  font-size: 11px;
+  font-weight: 600;
+  padding: 3px 8px;
   border-radius: 999px;
-  border: 2px solid #333;
-  cursor: pointer;
-  display: flex;
-  align-items: center;
-  padding: 0 8px;
-  gap: 4px;
-  transition: background-color 0.2s, border-color 0.2s;
+  max-width: 150px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 
-.toggle-knob {
+.status-pill.supported {
+  background-color: var(--success-soft);
+  color: var(--success);
+}
+
+.status-pill.unsupported {
+  background-color: var(--surface);
+  color: var(--text-muted);
+}
+
+/* Cards & Fieldsets */
+.panel {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 12px;
+  margin: 0;
+}
+
+.panel-legend {
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--text-muted);
+  margin: 0 0 10px 0;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* Mode Radio Cards */
+.mode-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.mode-option {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background-color: var(--bg);
+  cursor: pointer;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.mode-option:hover {
+  background-color: var(--surface-hover);
+}
+
+.mode-option.selected {
+  border-color: var(--accent);
+  background-color: var(--accent-soft);
+}
+
+.mode-option input[type="radio"] {
+  margin: 2px 0 0 0;
+  width: 16px;
+  height: 16px;
+  accent-color: var(--accent);
+  flex-shrink: 0;
+}
+
+.mode-text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.mode-name {
+  font-weight: 600;
+  font-size: 13px;
+  color: var(--text);
+}
+
+.mode-desc {
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
+/* Toggle Rows */
+.switch-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 44px;
+  padding: 6px 4px;
+  cursor: pointer;
+  gap: 12px;
+}
+
+.switch-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.switch-label {
+  font-weight: 600;
+  font-size: 13px;
+  color: var(--text);
+}
+
+.switch-desc {
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
+.switch-input {
+  width: 40px;
+  height: 22px;
+  accent-color: var(--accent);
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+/* Color Swatches */
+.color-section {
+  margin-top: 8px;
+  padding-top: 10px;
+  border-top: 1px solid var(--border);
+}
+
+.color-label {
+  display: block;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-muted);
+  margin-bottom: 8px;
+}
+
+.color-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.color-swatch {
   width: 28px;
   height: 28px;
   border-radius: 50%;
-  background-color: #333;
-  transition: transform 0.2s ease;
+  border: 2px solid transparent;
+  cursor: pointer;
+  padding: 0;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
 }
 
-.toggle-label {
-  flex: 1;
-  font-weight: 600;
-  font-size: 0.9rem;
+.color-swatch:hover {
+  transform: scale(1.1);
 }
 
-/* Estado ligado (verde) */
-.toggle.on {
-  background-color: #00e6a8;
-  border-color: #00e6a8;
+.color-swatch.selected {
+  border-color: var(--text);
+  box-shadow: 0 0 0 2px var(--bg) inset;
 }
 
-.toggle.on .toggle-knob {
-  background-color: #fff;
-  transform: translateX(54px);
-}
-
-/* Lista de sites */
-.sites-list {
-  margin-top: 2rem;
-  font-size: 0.8rem;
-}
-
-/* Texto lorem */
-.footer-text {
-  margin-top: 2rem;
-  font-size: 0.7rem;
+.unsupported-banner {
+  font-size: 12px;
+  color: var(--text-muted);
+  background-color: var(--surface);
+  border: 1px dashed var(--border);
+  border-radius: 10px;
+  padding: 10px 12px;
   text-align: center;
-}
-
-/* Dark mode automático */
-@media (prefers-color-scheme: dark) {
-  body {
-    background-color: #050608;
-    color: #f5f5f5;
-  }
-
-  .focus-icon {
-    background-color: #222;
-  }
-
-  .toggle {
-    border-color: #f5f5f5;
-  }
-
-  .toggle-knob {
-    background-color: #f5f5f5;
-  }
 }
