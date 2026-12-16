@@ -1,7 +1,10 @@
 # Focus Mode for News
 
-![Version](https://img.shields.io/badge/version-2.0.0-blue)
-![Manifest](https://img.shields.io/badge/manifest-v3-green)
+![Version](https://img.shields.io/badge/Version-2.3.2-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)
+![Manifest V3](https://img.shields.io/badge/Manifest-V3-0F9D58?style=for-the-badge&logo=googlechrome&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-Vanilla-323330?style=for-the-badge&logo=javascript&logoColor=white)
+![Privacy](https://img.shields.io/badge/Privacy-100%25_Local-10B981?style=for-the-badge&logo=adguard&logoColor=white)
+![i18n](https://img.shields.io/badge/i18n-Multi--language-7C3AED?style=for-the-badge&logo=googletranslate&logoColor=white)
 
 Uma extensão do Chrome projetada para remover distrações e proporcionar uma experiência de leitura limpa nos principais sites de notícias.
 
@@ -42,3 +45,9 @@ A extensão possui regras otimizadas para:
 
 ---
 Desenvolvido para melhorar sua produtividade e foco na leitura.
+
+## 📬 Contato
+
+[![X](https://img.shields.io/badge/X-@FraConca-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/FraConca)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Flavio%20Conca-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/flavio-conca/)
+[![Substack](https://img.shields.io/badge/Substack-Qodaverso-FF6719?style=for-the-badge&logo=substack&logoColor=white)](https://qodaverso.substack.com/)
